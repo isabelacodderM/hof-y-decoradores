@@ -22,6 +22,6 @@ def decorador(funcion):
 @decorador
 def saludar():
     print("Hola")
-    time.sleep(200)  # Simula que la función tarda
+    time.sleep(200)  #lo que se demora en aparecer en terminal
 
 saludar()
